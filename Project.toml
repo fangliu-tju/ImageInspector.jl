@@ -1,0 +1,14 @@
+name = "ImageInspector"
+uuid = "bb591756-2cb3-429d-81f2-7367b44b5cfc"
+authors = ["Fang Liu <fangliu@tju.edu.cn> and contributors"]
+version = "0.1.0"
+
+[compat]
+julia = "1.12"
+
+[extras]
+Aqua = "4c88cf16-eb10-579e-8560-4a9242c79595"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Aqua", "Test"]
